@@ -1,1 +1,8 @@
-<Solution />
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="IntuneAdvancedService.application/IntuneAdvancedService.application.csproj" />
+    <Project Path="IntuneAdvancedService.domain/IntuneAdvancedService.domain.csproj" />
+    <Project Path="IntuneAdvancedService.infrastructure/IntuneAdvancedService.infrastructure.csproj" />
+    <Project Path="IntuneAdvancedService.web/IntuneAdvancedService.web.csproj" />
+  </Folder>
+</Solution>

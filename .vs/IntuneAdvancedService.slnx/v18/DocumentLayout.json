@@ -1,7 +1,16 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\_DevWorking\\_Projects\\IntuneAdvancedService\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\_DevWorking\\_Projects\\IntuneAdvancedService\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0F1D02D-E357-455D-9439-B66A44037CCF}|IntuneAdvancedService.web\\IntuneAdvancedService.web.csproj|c:\\_devworking\\_projects\\intuneadvancedservice\\intuneadvancedservice.web\\intuneadvancedservice.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D0F1D02D-E357-455D-9439-B66A44037CCF}|IntuneAdvancedService.web\\IntuneAdvancedService.web.csproj|solutionrelative:intuneadvancedservice.web\\intuneadvancedservice.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 16,
           "Children": [
             {
               "$type": "Bookmark",
@@ -76,8 +85,38 @@
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\_DevWorking\\_Projects\\IntuneAdvancedService\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\_DevWorking\\_Projects\\IntuneAdvancedService\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-08T10:13:56.723Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IntuneAdvancedService.web",
+              "DocumentMoniker": "C:\\_DevWorking\\_Projects\\IntuneAdvancedService\\IntuneAdvancedService.web\\IntuneAdvancedService.web.csproj",
+              "RelativeDocumentMoniker": "IntuneAdvancedService.web\\IntuneAdvancedService.web.csproj",
+              "ToolTip": "C:\\_DevWorking\\_Projects\\IntuneAdvancedService\\IntuneAdvancedService.web\\IntuneAdvancedService.web.csproj",
+              "RelativeToolTip": "IntuneAdvancedService.web\\IntuneAdvancedService.web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-08T10:10:30.417Z",
+              "EditorCaption": ""
             }
           ]
         }
